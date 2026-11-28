@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossier de presse · Veille Direct</title>
+<meta name="description" content="Dossier de presse de Veille Direct, la revue de presse personnelle sur iPhone : présentation, histoire, images à télécharger et contact.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="images/phare.jpg">
+<style>
+  :root { --nuit:#0E2A47; --nuit-2:#163A5E; --turquoise:#5BC0D0; --turq-fonce:#1D7380; --clair:#F3F5F2; --encre:#12263D; --gris:#4A5A6A; --trait:#DCE3E1; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; color:var(--encre); background:#fff; -webkit-font-smoothing:antialiased; }
+  a { color:var(--turq-fonce); }
+  .bloc { max-width:960px; margin:0 auto; padding:0 24px; }
+  h1,h2,h3 { font-family:-apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; margin:0; letter-spacing:-.01em; }
+  .surtitre { font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--turq-fonce); margin:0 0 8px; }
+
+  header { background:var(--nuit); color:#F2F5F4; padding:40px 0 48px; }
+  header .marque { display:flex; align-items:center; gap:16px; }
+  header .marque img { width:72px; height:72px; border-radius:16px; }
+  header .surtitre { color:var(--turquoise); margin:0 0 4px; }
+  header h1 { font-size:44px; line-height:1.05; font-weight:800; }
+  header .chapo { font-size:21px; color:#BFD8D5; margin:26px 0 0; max-width:40em; }
+
+  section { padding:44px 0; border-bottom:1px solid var(--trait); }
+  section h2 { font-size:30px; font-weight:800; margin-bottom:16px; }
+  p { margin:0 0 14px; }
+
+  .fiche { display:grid; grid-template-columns:200px 1fr; border:1px solid var(--trait); border-radius:16px; overflow:hidden; }
+  .fiche div { padding:11px 18px; border-bottom:1px solid var(--trait); }
+  .fiche div:nth-last-child(-n+2) { border-bottom:0; }
+  .fiche .c { background:var(--clair); font-weight:700; color:var(--gris); }
+
+  .points { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+  .point { background:var(--clair); border-radius:16px; padding:20px 22px; border-left:5px solid var(--turquoise); }
+  .point h3 { font-size:19px; margin-bottom:6px; }
+  .point p { margin:0; color:var(--gris); }
+
+  .images { display:grid; grid-template-columns:repeat(5,1fr); gap:14px; }
+  .images figure { margin:0; }
+  .images img { width:100%; border-radius:14px; display:block; box-shadow:0 6px 18px rgba(14,42,71,.18); }
+  .images figcaption { font-size:13px; color:var(--gris); margin-top:6px; line-height:1.35; }
+  .autres { display:grid; grid-template-columns:160px 1fr; gap:24px; align-items:center; margin-top:28px; }
+  .autres img { width:100%; border-radius:14px; display:block; }
+  .bouton { display:inline-block; background:var(--nuit); color:#fff; text-decoration:none; font-weight:700; padding:12px 20px; border-radius:999px; margin:6px 10px 0 0; }
+
+  .citation { font-size:21px; line-height:1.45; border-left:5px solid var(--turquoise); padding:4px 0 4px 20px; margin:22px 0; color:var(--nuit); }
+  .citation small { display:block; font-size:15px; color:var(--gris); margin-top:8px; }
+
+  footer { padding:28px 0 44px; font-size:14px; color:var(--gris); }
+
+  @media screen and (max-width:760px) {
+    header h1 { font-size:34px; }
+    .fiche { grid-template-columns:1fr; }
+    .fiche .c { border-bottom:0; padding-bottom:0; }
+    .points { grid-template-columns:1fr; }
+    .images { grid-template-columns:repeat(2,1fr); }
+    .autres { grid-template-columns:1fr; }
+  }
+  @page { size:A4; margin:12mm 12mm; }
+  @media print {
+    body { font-size:10.5px; line-height:1.45; }
+    .bloc { max-width:none; padding:0; }
+    header { padding:14px 16px 16px; -webkit-print-color-adjust:exact; print-color-adjust:exact; border-radius:10px; }
+    header .marque img { width:48px; height:48px; border-radius:11px; }
+    header h1 { font-size:24px; }
+    header .chapo { font-size:12.5px; margin-top:10px; }
+    section { padding:10px 0; border-bottom:0; }
+    section h2 { font-size:16px; margin-bottom:6px; }
+    .surtitre { font-size:9px; margin-bottom:2px; }
+    p { margin-bottom:6px; }
+    .fiche { grid-template-columns:120px 1fr; border-radius:8px; }
+    .fiche div { padding:3px 10px; }
+    .points { gap:8px; }
+    .point { padding:8px 10px; border-radius:8px; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .point h3 { font-size:12px; margin-bottom:2px; }
+    .fiche .c { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    .citation { font-size:13px; margin:10px 0; padding-left:12px; }
+    .citation small { font-size:10px; margin-top:2px; }
+    .images-section { break-before:auto; }
+    .images { gap:8px; grid-template-columns:repeat(5,1fr); }
+    .images img { border-radius:8px; box-shadow:none; }
+    .images figcaption { font-size:9.5px; }
+    .bouton, .autres { display:none; }
+    footer { padding:10px 0 0; font-size:9.5px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bloc">
+    <div class="marque">
+      <img src="presse/petit/icone-veille-direct.png" alt="Icône de Veille Direct : un phare">
+      <div>
+        <p class="surtitre">Dossier de presse</p>
+        <h1>Veille Direct</h1>
+      </div>
+    </div>
+    <p class="chapo">Une revue de presse personnelle sur iPhone, en 2 minutes. Veille Direct réunit les sites d'info de chacun dans une seule app et propose chaque jour une sélection à trier d'un geste du pouce. Gratuite, sans compte, sans publicité, sans pistage par l'app.</p>
+  </div>
+</header>
+
+<section>
+  <div class="bloc">
+    <p class="surtitre">En bref</p>
+    <h2>La fiche</h2>
+    <div class="fiche">
+      <div class="c">Nom</div><div>Veille Direct</div>
+      <div class="c">En une phrase</div><div>Ta revue de presse en 2 minutes</div>
+      <div class="c">Sortie</div><div>26 novembre 2026, sur l'App Store</div>
+      <div class="c">Appareil</div><div>iPhone (iOS 26 ou plus récent)</div>
+      <div class="c">Prix</div><div>Gratuite, sans achat intégré ni abonnement</div>
+      <div class="c">Langue</div><div>Français</div>
+      <div class="c">Catégorie</div><div>Actualités</div>
+      <div class="c">Créateur</div><div>Patrick Gontard, développeur indépendant (projet personnel)</div>
+      <div class="c">App Store</div><div><a href="https://apps.apple.com/fr/app/veille-direct/id6831381076">apps.apple.com/fr/app/veille-direct/id6831381076</a></div>
+      <div class="c">Site</div><div><a href="https://veilledirect.github.io">veilledirect.github.io</a></div>
+      <div class="c">Contact presse</div><div><a href="mailto:veilledirect@icloud.com">veilledirect@icloud.com</a></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="bloc">
+    <p class="surtitre">L'histoire</p>
+    <h2>Une app née d'une habitude du matin</h2>
+    <p>Chaque jour, Patrick Gontard passait une demi-heure à faire le tour de ses sites d'info. Plutôt que d'ouvrir dix onglets, il a imaginé une app qui les réunit et qui lui propose l'essentiel, à trier en quelques gestes.</p>
+    <p>Il l'a conçue avec l'aide d'un assistant d'intelligence artificielle, en jouant le rôle du client : il définit ce qu'il veut, teste et valide chaque étape. Une trentaine d'amis l'ont essayée pendant plusieurs semaines avant sa sortie sur l'App Store, le 26 novembre 2026.</p>
+    <p class="citation">« Pour le travail, pour soi ou pour ses loisirs, chacun compose la veille qui lui ressemble. »<small>Patrick Gontard, créateur de Veille Direct</small></p>
+  </div>
+</section>
+
+<section>
+  <div class="bloc">
+    <p class="surtitre">Ce qu'elle fait</p>
+    <h2>Les fonctions principales</h2>
+    <div class="points">
+      <div class="point"><h3>L'essentiel du jour</h3><p>Une sélection d'articles en cartes : à droite pour lire plus tard, à gauche pour passer, une étoile pour garder en favori. L'app apprend des choix de chacun.</p></div>
+      <div class="point"><h3>Des rubriques toutes prêtes</h3><p>Actualité, International, Économie, Technologies, Sciences, Sport, Culture, Cinéma, Jeux vidéo… ou des rubriques à soi, avec ses propres mots-clés.</p></div>
+      <div class="point"><h3>Ma région</h3><p>L'actualité de son département, presse locale comprise, pour tous les départements. L'app ne demande jamais la position du téléphone.</p></div>
+      <div class="point"><h3>Un large choix de sources</h3><p>De la presse nationale aux médias locaux, plus ses propres sites ou flux RSS, des chaînes YouTube et des comptes Bluesky ou Mastodon.</p></div>
+      <div class="point"><h3>Traduire à la demande</h3><p>Un article en anglais se traduit en français sur l'iPhone lui-même : rien n'est envoyé ailleurs.</p></div>
+      <div class="point"><h3>Les données restent à soi</h3><p>Pas de compte, pas de publicité, pas de pistage par l'app. Favoris, notes et rubriques restent sur l'iPhone et dans l'iCloud de chacun.</p></div>
+    </div>
+    <p style="margin-top:20px;color:var(--gris)">Veille Direct n'a aucun lien avec les journaux proposés. Elle affiche ce qu'ils publient eux-mêmes dans leurs flux, sans rien contourner : un article réservé aux abonnés le reste.</p>
+  </div>
+</section>
+
+<section class="images-section">
+  <div class="bloc">
+    <p class="surtitre">Images</p>
+    <h2>À télécharger</h2>
+    <p>Images libres d'utilisation pour un article sur Veille Direct. Cliquer sur une image pour l'ouvrir en grand.</p>
+    <div class="images">
+      <figure><a href="presse/capture-1-essentiel.jpg"><img src="presse/petit/capture-1-essentiel.jpg" alt="Capture : L'essentiel du jour"></a><figcaption>L'essentiel du jour</figcaption></figure>
+      <figure><a href="presse/capture-2-pouce.jpg"><img src="presse/petit/capture-2-pouce.jpg" alt="Capture : trier du pouce"></a><figcaption>Trier d'un geste du pouce</figcaption></figure>
+      <figure><a href="presse/capture-5-rubriques.jpg"><img src="presse/petit/capture-5-rubriques.jpg" alt="Capture : choix des rubriques"></a><figcaption>Choisir ses rubriques</figcaption></figure>
+      <figure><a href="presse/capture-6-region.jpg"><img src="presse/petit/capture-6-region.jpg" alt="Capture : Ma région"></a><figcaption>Ma région</figcaption></figure>
+      <figure><a href="presse/capture-7-donnees.jpg"><img src="presse/petit/capture-7-donnees.jpg" alt="Capture : les données restent à toi"></a><figcaption>Sans compte ni pistage</figcaption></figure>
+    </div>
+    <div class="autres">
+      <img src="presse/petit/visuel-veille-direct.jpg" alt="Visuel de présentation de Veille Direct">
+      <div>
+        <p><strong>Aussi :</strong> le visuel de présentation (1000 × 1000) et l'icône de l'app (1024 × 1024).</p>
+        <a class="bouton" href="presse/visuel-veille-direct.jpg">Visuel</a>
+        <a class="bouton" href="presse/icone-veille-direct.png">Icône</a>
+        <a class="bouton" href="presse/veille-direct-dossier-de-presse.zip">Tout télécharger (.zip)</a>
+      </div>
+    </div>
+    <p style="margin-top:20px;color:var(--gris);font-size:15px">L'icône reprend « La connaissance éclaire le monde », illustration de Caroline.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="bloc">Dossier de presse de Veille Direct · novembre 2026 · <a href="https://veilledirect.github.io">veilledirect.github.io</a> · <a href="mailto:veilledirect@icloud.com">veilledirect@icloud.com</a></div>
+</footer>
+
+</body>
+</html>
