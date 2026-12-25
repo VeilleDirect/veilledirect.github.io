@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veille Direct · Your news roundup in 2 minutes</title>
-<meta name="description" content="Veille Direct brings your news sites together in one iPhone app. Every day, Highlights picks a selection for you to sort with a flick of your thumb. Free, no account, no ads, no tracking by the app.">
+<meta name="description" content="Veille Direct brings your news sites together in one app, on iPhone and Android. Every day, Highlights picks a selection for you to sort with a flick of your thumb. Free, no account, no ads, no tracking by the app.">
 <meta property="og:title" content="Veille Direct · Your news roundup in 2 minutes">
 <meta property="og:description" content="All your news sites in one app. Free, no account, no ads, no tracking by the app.">
-<meta property="og:image" content="https://veilledirect.github.io/en/images/visual.jpg">
+<meta property="og:image" content="https://veilledirect.github.io/en/images/visual-android.jpg">
 <meta name="apple-itunes-app" content="app-id=6831381076">
 <link rel="icon" href="../images/phare.jpg">
 <link rel="alternate" hreflang="fr" href="https://veilledirect.github.io/">
@@ -38,6 +38,8 @@
   .tete h1 span { color: var(--turquoise); }
   .tete .chapo { font-size: 21px; color: var(--doux); margin: 22px 0 30px; max-width: 34em; }
   .appstore { display: inline-flex; align-items: center; gap: 12px; background: var(--blanc); color: var(--nuit); text-decoration: none; font-weight: 800; font-size: 19px; padding: 15px 26px; border-radius: 16px; box-shadow: 0 10px 28px rgba(4,16,30,.45); }
+  .magasins { display: flex; flex-wrap: wrap; gap: 14px; }
+  .magasins.centre { justify-content: center; }
   .appstore svg { width: 24px; height: 24px; }
   .appstore small { display: block; font-size: 12px; font-weight: 600; color: var(--gris); letter-spacing: .3px; }
   .gratuit { display: block; margin-top: 12px; font-size: 15px; color: var(--doux); }
@@ -129,36 +131,36 @@
 <header class="bloc">
   <div class="barre">
     <a class="marque" href="#"><img src="../images/phare.jpg" alt="">Veille Direct</a>
-    <span><a class="langue" href="../" lang="fr">Français</a><a class="petit-bouton" href="https://apps.apple.com/app/veille-direct/id6831381076">Download</a></span>
+    <span><a class="langue" href="../" lang="fr">Français</a><a class="petit-bouton" href="#telecharger">Download</a></span>
   </div>
   <div class="tete">
     <div>
-      <p class="surtitre">Free iPhone app</p>
+      <p class="surtitre">Free app, iPhone and Android</p>
       <h1>Your news roundup in <span>2 minutes</span></h1>
       <p class="chapo">All your news sites in one app. Every day, Highlights picks a selection of articles for you to sort with a flick of your thumb.</p>
-      <a class="appstore" href="https://apps.apple.com/app/veille-direct/id6831381076">
-        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-        <span><small>Download on the</small>App Store</span>
-      </a>
-      <span class="gratuit">Free · iPhone and iPad · iOS 18 or later</span>
+      <div class="magasins" id="telecharger">
+      <a class="appstore" href="https://apps.apple.com/app/veille-direct/id6831381076"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>iPhone, download on the</small>App Store</span></a>
+      <a class="appstore" href="https://play.google.com/store/apps/details?id=com.patrickgontard.veilledirect&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>Android, get it on</small>Google Play</span></a>
+    </div>
+      <span class="gratuit">Free · iOS 18 or Android 10, or later</span>
       <ul class="pastilles">
         <li>No account</li>
         <li>No ads</li>
         <li>No tracking by the app</li>
       </ul>
     </div>
-    <img class="visuel" src="images/visual.jpg" alt="Veille Direct on iPhone: Highlights, a card to sort with your thumb">
+    <img class="visuel" src="images/visual-android.jpg" alt="Same lighthouse, two shores: Veille Direct on iPhone and on Android, on either side of the lighthouse">
   </div>
 </header>
 
 <section class="clair">
   <div class="bloc">
     <p class="surtitre">How it works</p>
-    <h2>Three gestures to catch up on the news</h2>
+    <h2>Three steps to catch up on the news</h2>
     <p class="intro">Pick your sections, let the app gather the articles, then sort them with your thumb. That's it.</p>
     <div class="ecrans">
-      <div class="ecran"><img src="images/e1.jpg" alt="Choosing sections: News, World, Business, Technology, Science, Space…" loading="lazy"><h3>1. Pick your sections</h3><p>News, science, sports, movies… or create your own.</p></div>
-      <div class="ecran"><img src="images/e2.jpg" alt="Highlights: a NASA card to sort, with Skip, Favorite and Read later" loading="lazy"><h3>2. Sort with your thumb</h3><p>Right to read later, left to skip, double-tap for favorites.</p></div>
+      <div class="ecran"><img src="images/sections.jpg" alt="Choosing sections: News, World, Business, Technology, Science, Space…" loading="lazy"><h3>1. Pick your sections</h3><p>News, science, sports, movies… or create your own.</p></div>
+      <div class="ecran"><img src="images/gestures.jpg" alt="Highlights: a NASA card to sort, with the Read later, Back, Skip and Favorite arrows" loading="lazy"><h3>2. Sort with your thumb</h3><p>Up to skip, left to read later, right for favorites, down to go back.</p></div>
       <div class="ecran"><img src="images/e3.jpg" alt="A NASA article open in Veille Direct" loading="lazy"><h3>3. Read at your own pace</h3><p>Articles open in the app, in Reader mode when the site allows it.</p></div>
     </div>
   </div>
@@ -168,16 +170,16 @@
   <div class="bloc">
     <p class="surtitre">Features</p>
     <h2>Everything you need to keep up, effortlessly</h2>
-    <p class="intro">An app designed for iPhone, made to be used with one hand.</p>
+    <p class="intro">An app designed for your phone, made to be used with one hand.</p>
     <div class="grille">
       <div class="carte"><h3>Today's Highlights</h3><p>A selection of articles from your sections, as cards to sort. The app learns from your choices.</p></div>
       <div class="carte"><h3>Ready-made sections</h3><p>News, World, Business, Technology, Science, Space, Sports… with well-known publishers, and keyword filters to keep only what interests you.</p></div>
       <div class="carte"><h3>A huge catalog</h3><p>Thousands of checked sources in English and in French, plus your own sites or RSS feeds, YouTube channels and Bluesky or Mastodon accounts.</p></div>
       <div class="carte"><h3>Search</h3><p>An exact phrase in quotes, across all your articles, then narrow it down by section, source or period.</p></div>
-      <div class="carte"><h3>Translation</h3><p>An article in French? Long-press, "Translate to English". It's done on your iPhone, nothing is sent anywhere else.</p></div>
-      <div class="carte"><h3>Share to the app</h3><p>From Safari or any app: Share, then Veille Direct. The link waits for you in "Read later".</p></div>
-      <div class="carte"><h3>Read in comfort</h3><p>Articles open in Reader mode when the site allows it. Prefer your own browser? It's a setting.</p></div>
-      <div class="carte"><h3>Local news from France</h3><p>Following French news? "My region" brings you the local press of any French département, without ever asking for your location.</p></div>
+      <div class="carte"><h3>Translation</h3><p>An article in French? Long-press, "Translate to English". It's done on your phone, nothing is sent anywhere else.</p></div>
+      <div class="carte"><h3>Share to the app</h3><p>From your browser or any app: Share, then Veille Direct. The link waits for you in "Read later".</p></div>
+      <div class="carte"><h3>Read or listen</h3><p>Reader mode when the site allows it, or the article read aloud by your phone, even with the screen locked.</p></div>
+      <div class="carte"><h3>Local news from France</h3><p>Following French news? "My département" brings you the local press of any part of France, without ever asking for your location.</p></div>
       <div class="carte"><h3>Widgets and dark mode</h3><p>New articles on your Home Screen, dark mode, and text size to your liking.</p></div>
     </div>
     <p style="margin:36px 0 0"><a class="appstore" href="https://youtu.be/Kvmqqm55kZ8">
@@ -208,10 +210,10 @@
       <ul>
         <li>No account to create, no email address required.</li>
         <li>No ads, and the app doesn't track you.</li>
-        <li>Your favorites, notes and sections stay on your iPhone and in your own iCloud. Nobody else can access them, not even us.</li>
+        <li>Your favorites, notes and sections stay on your phone and in your own backup: iCloud on iPhone, your Google account on Android if you turned it on. Nobody else can access them, not even us.</li>
         <li>The sites you read keep their own rules: a subscriber-only article stays subscriber-only.</li>
       </ul>
-      <a class="lien" href="privacy.html">Read the privacy policy →</a>
+      <a class="lien" href="privacy.html">Privacy on iPhone →</a> &nbsp; <a class="lien" href="privacy-android.html">Privacy on Android →</a>
     </div>
   </div>
 </section>
@@ -223,11 +225,11 @@
     <div style="margin-top:28px">
       <details><summary>Is it really free?</summary><p>Yes. No subscription, no in-app purchases, no ads.</p></details>
       <details><summary>Does it work on iPad and Mac?</summary><p>On iPad, yes: the app looks like it does on iPhone, only bigger, with the same gestures. On Mac, not yet.</p></details>
-      <details><summary>What about Android?</summary><p>Not for now: Veille Direct is an iPhone app.</p></details>
+      <details><summary>What about Android?</summary><p>Yes! Veille Direct has been on <a href="https://play.google.com/store/apps/details?id=com.patrickgontard.veilledirect&amp;hl=en">Google Play</a> since December 24, 2026, for Android 10 or later. It's free, just like on iPhone.</p></details>
       <details><summary>Can I add my own sites?</summary><p>Yes: Settings, then My sources. You can add a site, an RSS feed, a YouTube channel or a Bluesky or Mastodon account. You can also import an OPML file from another reader.</p></details>
       <details><summary>Why is it called Veille Direct?</summary><p>"Veille" is French for keeping watch on a topic. The app was born in France, and it now speaks English too.</p></details>
       <details><summary>A site is missing from the catalog. How do I suggest it?</summary><p>From the app, in My sources, or by email at <a href="mailto:veilledirect@icloud.com">veilledirect@icloud.com</a>.</p></details>
-      <details><summary>I'm changing iPhones. Will I lose everything?</summary><p>No: your favorites, notes, sections and settings go through your own iCloud and come back on your new iPhone.</p></details>
+      <details><summary>I'm changing phones. Will I lose everything?</summary><p>From one iPhone to another, your favorites, notes, sections and settings go through your own iCloud. From one Android phone to another, they can come back with your phone's backup, if it's turned on.</p></details>
       <details><summary>Who makes Veille Direct?</summary><p>It's a personal project, made in my spare time. Veille Direct has no tie to the publishers it shows: it displays what they publish themselves, without getting around anything.</p></details>
     </div>
   </div>
@@ -238,11 +240,11 @@
   <div class="bloc">
     <img src="../images/phare.jpg" alt="The Veille Direct lighthouse">
     <h2>Ready to save time every day?</h2>
-    <p>Free on the App Store, for iPhone and iPad.</p>
-    <a class="appstore" href="https://apps.apple.com/app/veille-direct/id6831381076">
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-      <span><small>Download on the</small>App Store</span>
-    </a>
+    <p>Free, on iPhone and Android.</p>
+    <div class="magasins centre">
+      <a class="appstore" href="https://apps.apple.com/app/veille-direct/id6831381076"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>iPhone, download on the</small>App Store</span></a>
+      <a class="appstore" href="https://play.google.com/store/apps/details?id=com.patrickgontard.veilledirect&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>Android, get it on</small>Google Play</span></a>
+    </div>
   </div>
 </div>
 

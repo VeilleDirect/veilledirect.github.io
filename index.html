@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veille Direct · Ta revue de presse en 2 minutes</title>
-<meta name="description" content="Veille Direct réunit tes sites d'info dans une seule app iPhone. Chaque jour, L'essentiel te propose une sélection à trier d'un geste du pouce. Gratuite, sans compte, sans pub, sans pistage par l'app.">
+<meta name="description" content="Veille Direct réunit tes sites d'info dans une seule app, sur iPhone et Android. Chaque jour, L'essentiel te propose une sélection à trier d'un geste du pouce. Gratuite, sans compte, sans pub, sans pistage par l'app.">
 <meta property="og:title" content="Veille Direct · Ta revue de presse en 2 minutes">
 <meta property="og:description" content="Tes sites d'info dans une seule app. Gratuite, sans compte, sans pub, sans pistage par l'app.">
-<meta property="og:image" content="https://veilledirect.github.io/images/visuel.jpg">
+<meta property="og:image" content="https://veilledirect.github.io/images/visuel-android.jpg">
 <meta name="apple-itunes-app" content="app-id=6831381076">
 <link rel="icon" href="images/phare.jpg">
 <link rel="alternate" hreflang="fr" href="https://veilledirect.github.io/">
@@ -38,6 +38,8 @@
   .tete h1 span { color: var(--turquoise); }
   .tete .chapo { font-size: 21px; color: var(--doux); margin: 22px 0 30px; max-width: 34em; }
   .appstore { display: inline-flex; align-items: center; gap: 12px; background: var(--blanc); color: var(--nuit); text-decoration: none; font-weight: 800; font-size: 19px; padding: 15px 26px; border-radius: 16px; box-shadow: 0 10px 28px rgba(4,16,30,.45); }
+  .magasins { display: flex; flex-wrap: wrap; gap: 14px; }
+  .magasins.centre { justify-content: center; }
   .appstore svg { width: 24px; height: 24px; }
   .appstore small { display: block; font-size: 12px; font-weight: 600; color: var(--gris); letter-spacing: .3px; }
   .gratuit { display: block; margin-top: 12px; font-size: 15px; color: var(--doux); }
@@ -129,36 +131,36 @@
 <header class="bloc">
   <div class="barre">
     <a class="marque" href="#"><img src="images/phare.jpg" alt="">Veille Direct</a>
-    <span><a class="langue" href="en/" lang="en">English</a><a class="petit-bouton" href="https://apps.apple.com/fr/app/veille-direct/id6831381076">Télécharger</a></span>
+    <span><a class="langue" href="en/" lang="en">English</a><a class="petit-bouton" href="#telecharger">Télécharger</a></span>
   </div>
   <div class="tete">
     <div>
-      <p class="surtitre">App iPhone gratuite</p>
+      <p class="surtitre">App gratuite, iPhone et Android</p>
       <h1>Ta revue de presse en <span>2 minutes</span></h1>
       <p class="chapo">Tes sites d’info réunis dans une seule app. Chaque jour, L’essentiel te propose une sélection d’articles à trier d’un geste du pouce.</p>
-      <a class="appstore" href="https://apps.apple.com/fr/app/veille-direct/id6831381076">
-        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-        <span><small>Télécharger sur</small>l’App Store</span>
-      </a>
-      <span class="gratuit">Gratuite · iPhone et iPad · iOS 26 ou plus récent</span>
+      <div class="magasins" id="telecharger">
+      <a class="appstore" href="https://apps.apple.com/fr/app/veille-direct/id6831381076"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>iPhone, télécharger sur</small>l’App Store</span></a>
+      <a class="appstore" href="https://play.google.com/store/apps/details?id=com.patrickgontard.veilledirect&amp;hl=fr"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>Android, télécharger sur</small>Google Play</span></a>
+    </div>
+      <span class="gratuit">Gratuite · iOS 18 ou Android 10, ou plus récent</span>
       <ul class="pastilles">
         <li>Pas de compte</li>
         <li>Pas de publicité</li>
         <li>Pas de pistage par l’app</li>
       </ul>
     </div>
-    <img class="visuel" src="images/visuel.jpg" alt="Veille Direct sur iPhone : les rubriques pour le travail, pour soi et pour ses loisirs, et la rubrique IA">
+    <img class="visuel" src="images/visuel-android.jpg" alt="Même phare, deux rives : Veille Direct sur iPhone et sur Android, de chaque côté du phare">
   </div>
 </header>
 
 <section class="clair">
   <div class="bloc">
     <p class="surtitre">Comment ça marche</p>
-    <h2>Trois gestes pour faire le tour de l’info</h2>
+    <h2>Trois étapes pour faire le tour de l’info</h2>
     <p class="intro">Choisis tes rubriques, laisse l’app rassembler les articles, puis trie-les du pouce. C’est tout.</p>
     <div class="ecrans">
-      <div class="ecran"><img src="images/e4.jpg" alt="Écran de choix des rubriques : Actualité, Économie, Sciences, Technologies, Espace, Cinéma et séries…" loading="lazy"><h3>1. Choisis tes rubriques</h3><p>Actualité, sciences, sport, cinéma… ou crée les tiennes.</p></div>
-      <div class="ecran"><img src="images/e2.jpg" alt="Écran Trie tes articles du pouce : glisser à droite pour À lire, à gauche pour passer" loading="lazy"><h3>2. Trie du pouce</h3><p>À droite à lire, à gauche on passe, deux touchers pour les favoris.</p></div>
+      <div class="ecran"><img src="images/rubriques.jpg" alt="Écran de choix des rubriques : Actualité, Économie, Sciences, Technologies, Espace, Cinéma et séries…" loading="lazy"><h3>1. Choisis tes rubriques</h3><p>Actualité, sciences, sport, cinéma… ou crée les tiennes.</p></div>
+      <div class="ecran"><img src="images/gestes.jpg" alt="L’essentiel : un article à trier, avec les flèches À lire, Retour, Passer et Favori" loading="lazy"><h3>2. Trie du pouce</h3><p>Vers le haut on passe, à gauche à lire, à droite en favori, vers le bas on revient.</p></div>
       <div class="ecran"><img src="images/lecture.jpg" alt="Un article de The Conversation ouvert dans Veille Direct, en mode Lecture" loading="lazy"><h3>3. Lis à ton rythme</h3><p>Les articles s’ouvrent dans l’app, en mode Lecture quand le site le permet.</p></div>
     </div>
   </div>
@@ -184,16 +186,16 @@
   <div class="bloc">
     <p class="surtitre">Les fonctions</p>
     <h2>Tout ce qu’il faut pour une veille sans effort</h2>
-    <p class="intro">Une app pensée pour l’iPhone, qu’on utilise d’une seule main.</p>
+    <p class="intro">Une app pensée pour ton téléphone, qu’on utilise d’une seule main.</p>
     <div class="grille">
       <div class="carte"><h3>L’essentiel du jour</h3><p>Une sélection d’articles de tes rubriques, en cartes à trier. L’app apprend de tes choix.</p></div>
       <div class="carte"><h3>Des rubriques prêtes</h3><p>Actualité, Technologies, Sciences, Sport, Culture… avec des filtres par mot pour ne garder que ce qui t’intéresse.</p></div>
-      <div class="carte"><h3>Ma région</h3><p>L’actualité de ton département, presse locale comprise. L’app ne te demande jamais ta position.</p></div>
+      <div class="carte"><h3>Ton département</h3><p>Son actualité, presse locale comprise. L’app ne te demande jamais ta position.</p></div>
       <div class="carte"><h3>La recherche</h3><p>Une expression exacte entre guillemets, dans tous tes articles, puis affine par rubrique, source ou période.</p></div>
-      <div class="carte"><h3>La traduction</h3><p>Un article en anglais ? Appui long, « Traduire en français ». C’est fait sur ton iPhone, rien n’est envoyé ailleurs.</p></div>
-      <div class="carte"><h3>Partager vers l’app</h3><p>Depuis Safari ou n’importe quelle app : Partager, puis Veille Direct. Le lien t’attend dans « À lire ».</p></div>
+      <div class="carte"><h3>La traduction</h3><p>Un article en anglais ? Appui long, « Traduire en français ». C’est fait sur ton téléphone, rien n’est envoyé ailleurs.</p></div>
+      <div class="carte"><h3>Partager vers l’app</h3><p>Depuis ton navigateur ou n’importe quelle app : Partager, puis Veille Direct. Le lien t’attend dans « À lire ».</p></div>
       <div class="carte"><h3>De très nombreuses sources</h3><p>De la presse nationale aux médias locaux, plus tes propres sites ou flux RSS, des chaînes YouTube et des comptes Bluesky ou Mastodon.</p></div>
-      <div class="carte"><h3>Lire confortablement</h3><p>Les articles s’ouvrent en mode Lecture quand le site le permet. Tu préfères ton navigateur ? C’est un réglage.</p></div>
+      <div class="carte"><h3>Lire ou écouter</h3><p>Le mode Lecture quand le site le permet, ou l’article lu à voix haute par ton téléphone, même écran verrouillé.</p></div>
       <div class="carte"><h3>Widgets et mode sombre</h3><p>Les nouveautés sur l’écran d’accueil, le mode sombre et la taille du texte à ton goût.</p></div>
     </div>
   </div>
@@ -205,7 +207,7 @@
     <h2>Chacun compose la veille qui lui ressemble</h2>
     <div class="trois" style="margin-top:32px">
       <div class="pourqui"><h3>Pour le travail</h3><p>Suivre son secteur, ses concurrents ou les nouveautés de son métier.</p><div class="tags"><span>IA</span><span>Cybersécurité</span><span>Économie</span><span>Linux</span></div></div>
-      <div class="pourqui"><h3>Pour soi</h3><p>Garder un œil sur l’actualité, sa région et sa santé.</p><div class="tags"><span>Actualité</span><span>Ma région</span><span>Santé</span><span>International</span></div></div>
+      <div class="pourqui"><h3>Pour soi</h3><p>Garder un œil sur l’actualité, sa région et sa santé.</p><div class="tags"><span>Actualité</span><span>Mon département</span><span>Santé</span><span>International</span></div></div>
       <div class="pourqui"><h3>Pour ses loisirs</h3><p>Tout ce qui te passionne, au même endroit.</p><div class="tags"><span>Cinéma &amp; séries</span><span>Sport</span><span>Espace</span><span>Jeux vidéo</span></div></div>
     </div>
   </div>
@@ -220,10 +222,10 @@
       <ul>
         <li>Pas de compte à créer, pas d’adresse e-mail demandée.</li>
         <li>Pas de publicité, et l’app ne te piste pas.</li>
-        <li>Tes favoris, tes notes et tes rubriques restent sur ton iPhone et dans ton propre iCloud. Personne d’autre n’y a accès, pas même nous.</li>
+        <li>Tes favoris, tes notes et tes rubriques restent sur ton téléphone et dans ta propre sauvegarde : iCloud sur iPhone, ton compte Google sur Android si tu l’as activée. Personne d’autre n’y a accès, pas même nous.</li>
         <li>Les sites que tu lis gardent leurs propres règles : un article réservé aux abonnés le reste.</li>
       </ul>
-      <a class="lien" href="confidentialite.html">Lire la politique de confidentialité →</a>
+      <a class="lien" href="confidentialite.html">Confidentialité sur iPhone →</a> &nbsp; <a class="lien" href="confidentialite-android.html">Confidentialité sur Android →</a>
     </div>
   </div>
 </section>
@@ -235,11 +237,11 @@
     <div style="margin-top:28px">
       <details><summary>Est-ce vraiment gratuit ?</summary><p>Oui. Pas d’abonnement, pas d’achat dans l’app, pas de publicité.</p></details>
       <details><summary>Ça marche sur iPad et sur Mac ?</summary><p>Sur iPad, oui : l’app s’affiche comme sur iPhone, en plus grand, avec les mêmes gestes. Sur Mac, pas encore.</p></details>
-      <details><summary>Et sur Android ?</summary><p>Pas pour l’instant : Veille Direct est une app iPhone.</p></details>
+      <details><summary>Et sur Android ?</summary><p>Oui ! Veille Direct est sur <a href="https://play.google.com/store/apps/details?id=com.patrickgontard.veilledirect&amp;hl=fr">Google Play</a> depuis le 24 décembre 2026, pour Android 10 ou plus récent. Elle est gratuite, comme sur iPhone.</p></details>
       <details><summary>Je peux ajouter mes propres sites ?</summary><p>Oui : Réglages, puis Mes sources. Tu peux ajouter un site, un flux RSS, une chaîne YouTube ou un compte Bluesky ou Mastodon. Tu peux aussi importer un fichier OPML depuis un autre lecteur.</p></details>
-      <details><summary>📤 Un post repéré sur LinkedIn ?</summary><p>Touche « Partager », choisis Veille Direct : tu le retrouves ensuite dans l’app, quand tu veux. Ça marche aussi depuis Safari, YouTube…</p></details>
+      <details><summary>📤 Un post repéré sur LinkedIn ?</summary><p>Touche « Partager », choisis Veille Direct : tu le retrouves ensuite dans l’app, quand tu veux. Ça marche aussi depuis ton navigateur, YouTube…</p></details>
       <details><summary>Un site manque au catalogue, comment le proposer ?</summary><p>Depuis l’app, dans Mes sources, ou par e-mail à <a href="mailto:veilledirect@icloud.com">veilledirect@icloud.com</a>.</p></details>
-      <details><summary>Je change d’iPhone, je perds tout ?</summary><p>Non : tes favoris, tes notes, tes rubriques et tes réglages passent par ton propre iCloud et reviennent sur ton nouvel iPhone.</p></details>
+      <details><summary>Je change de téléphone, je perds tout ?</summary><p>D’un iPhone à l’autre, tes favoris, tes notes, tes rubriques et tes réglages passent par ton propre iCloud. D’un Android à l’autre, ils peuvent revenir avec la sauvegarde de ton téléphone, si elle est activée.</p></details>
       <details><summary>Qui fait Veille Direct ?</summary><p>C’est un projet personnel, mené sur mon temps libre. Veille Direct n’a aucun lien avec les journaux proposés : elle montre ce qu’ils publient eux-mêmes, sans rien contourner.</p></details>
     </div>
   </div>
@@ -250,11 +252,11 @@
   <div class="bloc">
     <img src="images/phare.jpg" alt="Le phare de Veille Direct">
     <h2>Prêt à gagner du temps chaque jour ?</h2>
-    <p>Gratuite sur l’App Store, pour iPhone et iPad.</p>
-    <a class="appstore" href="https://apps.apple.com/fr/app/veille-direct/id6831381076">
-      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-      <span><small>Télécharger sur</small>l’App Store</span>
-    </a>
+    <p>Gratuite, sur iPhone et sur Android.</p>
+    <div class="magasins centre">
+      <a class="appstore" href="https://apps.apple.com/fr/app/veille-direct/id6831381076"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>iPhone, télécharger sur</small>l’App Store</span></a>
+      <a class="appstore" href="https://play.google.com/store/apps/details?id=com.patrickgontard.veilledirect&amp;hl=fr"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span><small>Android, télécharger sur</small>Google Play</span></a>
+    </div>
   </div>
 </div>
 
