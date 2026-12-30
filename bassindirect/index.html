@@ -3,49 +3,177 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="BassinDirect rassemble les sorties et activités près de chez vous sur le Bassin d’Arcachon.">
-<meta name="theme-color" content="#f6f8fa">
 <title>BassinDirect — Les sorties du Bassin d’Arcachon</title>
+<meta name="description" content="Marchés, spectacles, expos, balades : les sorties des 12 communes du Bassin d’Arcachon dans une application gratuite, sans publicité et sans compte.">
+<meta name="theme-color" content="#96dfdf">
+<link rel="icon" href="img/icone.png">
+<link rel="apple-touch-icon" href="img/icone.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="BassinDirect — Les sorties du Bassin d’Arcachon">
+<meta property="og:description" content="Les sorties des 12 communes du Bassin dans une application gratuite, sans publicité et sans compte.">
+<meta property="og:url" content="https://veilledirect.github.io/bassindirect/">
+<meta property="og:image" content="https://veilledirect.github.io/bassindirect/img/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { color-scheme: light; --ink:#123b50; --sea:#087b7d; --sand:#f5f2ea; }
-  * { box-sizing:border-box; }
-  body { margin:0; color:#1e292d; background:var(--sand); font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-  header { min-height:340px; padding:68px 22px 54px; color:var(--ink); background:linear-gradient(160deg,#b9ded5,#f7dda9 62%,#f57e50); }
-  header div, main, footer { max-width:860px; margin:auto; }
-  .brand { margin:0; font-size:clamp(42px,10vw,76px); line-height:1; letter-spacing:-.055em; }
-  header p { max-width:650px; margin:24px 0 0; font-size:clamp(22px,5vw,32px); line-height:1.2; font-weight:650; }
-  main { padding:34px 22px 52px; }
-  h2 { color:var(--ink); font-size:25px; line-height:1.25; }
-  .intro { font-size:19px; }
-  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin:26px 0; }
-  .features article { padding:18px; border-radius:18px; background:white; }
-  .features h3 { margin:0 0 5px; color:var(--sea); font-size:19px; }
-  .features p { margin:0; }
-  a { color:#006e72; }
-  .links { display:flex; flex-wrap:wrap; gap:12px 24px; padding:18px 0; }
-  footer { padding:20px 22px 36px; border-top:1px solid #d5d9d4; color:#536064; font-size:14px; }
+:root { color-scheme:light; --nuit:#12394b; --mer:#087e89; --fond:#12596a; --sable:#ffe4ae; --soleil:#ff8856; --creme:#fffdf8; }
+* { box-sizing:border-box; min-width:0; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--creme); color:var(--nuit); font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; overflow-x:clip; }
+img, video { display:block; max-width:100%; }
+h1, h2, h3, p, ul, figure { margin:0; }
+h2 { font-size:clamp(30px,4.4vw,48px); line-height:1.08; letter-spacing:-.012em; font-weight:800; text-wrap:balance; }
+h3 { font-size:21px; line-height:1.2; }
+a { color:inherit; text-underline-offset:3px; }
+:focus-visible { outline:3px solid var(--soleil); outline-offset:3px; }
+.bande { padding:clamp(56px,8vw,104px) max(5vw,20px); }
+.large { max-width:1160px; margin:auto; }
+.tel { border:9px solid var(--nuit); border-radius:clamp(34px,4.4vw,46px); overflow:hidden; background:var(--nuit); box-shadow:0 24px 50px #12394b3d; }
+.tel img, .tel video { width:100%; height:auto; }
+
+.haut { position:relative; overflow:hidden; background:linear-gradient(#96dfdf,#ffe4ae 62%); }
+.decor { position:absolute; bottom:-1px; left:50%; width:max(100%,900px); transform:translateX(-50%); height:auto; }
+.scene { position:relative; max-width:1160px; margin:auto; padding:clamp(34px,5vw,64px) max(5vw,20px) 0; display:grid; grid-template-columns:minmax(0,330px) minmax(0,1fr); gap:clamp(32px,7vw,96px); }
+.mots { order:2; padding-bottom:clamp(300px,31vw,400px); }
+.marque { font-size:clamp(46px,8.6vw,104px); line-height:.98; letter-spacing:-.05em; font-weight:800; }
+.marque span { color:#046e78; }
+.accroche { margin-top:20px; font-size:clamp(22px,2.7vw,31px); line-height:1.22; font-weight:650; max-width:20em; text-wrap:balance; }
+.bientot { display:inline-block; margin-top:26px; padding:14px 24px; border-radius:99px; background:var(--nuit); color:#fff; font-weight:700; }
+.gratuit { margin-top:14px; font-weight:600; }
+.danse { align-self:end; margin-bottom:-6px; }
+.danse .tel { border-bottom:0; border-radius:46px 46px 0 0; }
+.vague { position:absolute; bottom:-1px; left:0; width:100%; height:clamp(34px,6vw,84px); }
+
+.ecrans { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:64px clamp(28px,5vw,72px); margin-top:52px; }
+.ecrans .tel { max-width:290px; margin:auto; }
+.ecrans figcaption { max-width:290px; margin:22px auto 0; }
+.ecrans p { margin-top:6px; }
+
+.communes { background:var(--fond); color:#fff; }
+.communes ul { list-style:none; padding:0; margin-top:44px; display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:36px 18px; text-align:center; font-weight:650; line-height:1.25; }
+.communes img { height:clamp(72px,9vw,108px); width:auto; margin:0 auto 12px; filter:drop-shadow(0 8px 8px #0005); }
+.communes li:nth-child(odd) img { rotate:-5deg; } .communes li:nth-child(even) img { rotate:5deg; }
+
+.action { background:var(--sable); }
+.action .large { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,300px); gap:clamp(36px,8vw,120px); align-items:center; }
+.action dl { margin:36px 0 0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 36px; }
+.action dt { font-weight:800; font-size:21px; line-height:1.2; } .action dd { margin:6px 0 0; }
+
+.savoir p { max-width:44em; margin-top:18px; }
+footer { background:var(--nuit); color:#e4eef0; font-size:15px; }
+footer nav { display:flex; flex-wrap:wrap; gap:6px 30px; font-size:17px; font-weight:650; }
+footer nav a { padding:10px 0; }
+footer details { margin-top:26px; } summary { cursor:pointer; padding:8px 0; }
+footer details p { margin-top:8px; max-width:62em; }
+
+@media (max-width:760px) {
+  .scene { grid-template-columns:minmax(0,1fr); gap:34px; text-align:center; }
+  .mots { order:0; padding:0; } .accroche { margin-inline:auto; }
+  .danse { width:min(270px,72vw); margin-inline:auto; }
+  .ecrans { display:flex; gap:22px; overflow-x:auto; scroll-snap-type:x mandatory; margin:36px calc(-1*max(5vw,20px)) 0; padding:0 max(5vw,20px) 44px; }
+  .ecrans figure { flex:0 0 min(250px,70vw); scroll-snap-align:center; }
+  .communes ul { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .action .large { grid-template-columns:minmax(0,1fr); } .action .tel { width:min(270px,72vw); margin:auto; }
+}
+@media (max-width:400px) { .action dl { grid-template-columns:minmax(0,1fr); } .communes ul { font-size:15px; } }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
 </head>
 <body>
-<header><div>
-  <h1 class="brand">BassinDirect</h1>
-  <p>Les sorties et activités près de chez vous sur le Bassin d’Arcachon</p>
-</div></header>
+<header class="haut">
+  <svg class="decor" viewBox="0 0 430 145" aria-hidden="true">
+    <defs><g id="cabane" fill="#133d4c"><path d="M0 5h47v19H0zM-5 5L8-5h28L51 6H-5M-6 24h59v3H-6zM0 27h3v18H0zm17 0h3v17h-3zm24 0h3v18h-3z"/><path fill="#ffb365" d="M0 6 9-2l9 8v17H0z"/><path d="M6 13h7v10H6z"/><path fill="#ffdc99" d="M23 10h6v6h-6zm12 0h6v6h-6z"/><path stroke="#133d4c" stroke-width="2" d="M-5 26l-15 17M4 28l12 13m0-13L4 42"/></g></defs>
+    <circle cx="302" cy="103" r="36" fill="#ff8856"/>
+    <path fill="#609a98" d="M0 96q51-14 102 2t122 16l81 4 125-27v79H0"/>
+    <path fill="#087e89" d="M0 106q78 12 216 10t214-10v64H0"/>
+    <path fill="#12596a" d="M0 126q55-6 144 6t286-11v49H0"/>
+    <path fill="none" stroke="#ffe2aa" stroke-linecap="round" stroke-width="2" d="M272 119h51m-38 4h27m-13 4h25m-46 6h21M150 121h46m9 4h26m131-5h37m-15 6h18"/>
+    <use href="#cabane" transform="translate(345 77) scale(1.13)"/><use href="#cabane" transform="translate(237 94) scale(.74)"/>
+    <g transform="translate(62 0)" fill="#12394b"><path d="M90 110h81l-17 8h-50zm14 0 9-8h26l7 8h-4l-5-6h-22l-7 6z"/><path d="M122 102V78l2 24zM124 80l11 3-11 3z"/></g>
+    <path transform="translate(26 -13)" d="M167 83q7-3 12 3 2-7 10-7m8-11q5-2 9 2 3-5 8-5m-8 22q4-1 7 2 1-4 6-4" fill="none" stroke="#11455a" stroke-width="2"/>
+  </svg>
+  <div class="scene">
+    <div class="mots">
+      <h1 class="marque">Bassin<span>Direct</span></h1>
+      <p class="accroche">Les sorties des 12 communes du Bassin d’Arcachon, dans votre poche.</p>
+      <p class="bientot">Bientôt sur l’App Store</p>
+      <p class="gratuit">Gratuite, sans publicité et sans compte.</p>
+    </div>
+    <div class="danse"><div class="tel"><video src="danse.mp4" poster="img/danse.jpg" width="640" height="1250" autoplay muted loop playsinline preload="auto" aria-label="Ouverture de l’application : les blasons des 12 communes se posent sur la carte du Bassin, puis dansent"></video></div></div>
+  </div>
+  <svg class="vague" viewBox="0 0 430 35" preserveAspectRatio="none" aria-hidden="true"><path fill="#fffdf8" d="M0 14q112-20 220 0t210-4v26H0z"/></svg>
+</header>
+
 <main>
-  <p class="intro">Une idée de sortie, un atelier ou un marché ? BassinDirect rassemble les propositions repérées dans les communes du Bassin pour vous aider à choisir.</p>
-  <h2>Préparez votre prochaine sortie</h2>
-  <section class="features" aria-label="Fonctionnalités">
-    <article><h3>Choisissez où et quand</h3><p>Parcourez les communes et les dates disponibles, ou cherchez un lieu.</p></article>
-    <article><h3>Trouvez votre activité</h3><p>Filtrez par thème, sortie en famille, gratuité, intérieur ou extérieur.</p></article>
-    <article><h3>Gardez vos idées</h3><p>Enregistrez vos sorties et lieux favoris, puis ajoutez une sortie à votre calendrier.</p></article>
-  </section>
-  <p>Les informations sont regroupées à partir de sources citées dans l’application. Les horaires et emplacements peuvent changer : vérifiez les détails auprès de l’organisateur. La présence des food trucks est indicative : vérifiez avant de vous déplacer.</p>
-  <nav class="links" aria-label="Informations">
+<section class="bande"><div class="large">
+  <h2>Que faire sur le Bassin&nbsp;?</h2>
+  <div class="ecrans" tabindex="0" role="group" aria-label="Écrans de l’application">
+    <figure><div class="tel"><img src="img/idees.jpg" width="600" height="1304" loading="lazy" alt="Écran de l’application : des idées, une à une"></div><figcaption><h3>Des idées, une à une</h3><p>Une photo, une date, un lieu. Vous gardez l’idée ou vous passez à la suivante.</p></figcaption></figure>
+    <figure><div class="tel"><img src="img/liste.jpg" width="600" height="1304" loading="lazy" alt="Écran de l’application : toutes les dates en liste"></div><figcaption><h3>Toutes les dates en liste</h3><p>Du matin au soir, jour après jour, avec les sorties gratuites et celles pour les enfants signalées.</p></figcaption></figure>
+    <figure><div class="tel"><img src="img/plan.jpg" width="600" height="1304" loading="lazy" alt="Écran de l’application : les sorties sur le plan"></div><figcaption><h3>Les sorties sur le plan</h3><p>Repérez d’un coup d’œil ce qui se passe près de chez vous.</p></figcaption></figure>
+    <figure><div class="tel"><img src="img/activites.jpg" width="600" height="1304" loading="lazy" alt="Écran de l’application : l’activité qui vous plaît"></div><figcaption><h3>L’activité qui vous plaît</h3><p>Marchés, expos, musique, nature, sport… et aussi les cinémas et les food trucks.</p></figcaption></figure>
+    <figure><div class="tel"><img src="img/fiche.jpg" width="600" height="1304" loading="lazy" alt="Écran de l’application : tout pour y aller"></div><figcaption><h3>Tout pour y aller</h3><p>Horaires, prix, adresse et itinéraire. Un bouton ajoute la sortie à votre calendrier.</p></figcaption></figure>
+    <figure><div class="tel"><img src="img/favoris.jpg" width="600" height="1304" loading="lazy" alt="Écran de l’application : vos favoris sous la main"></div><figcaption><h3>Vos favoris sous la main</h3><p>Gardez vos sorties et suivez vos lieux : leur programme se met à jour tout seul.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="bande communes"><div class="large">
+  <h2>12 communes, du Cap Ferret à Mios</h2>
+  <ul>
+    <li><img src="img/blason-legecapferret.png" loading="lazy" alt="">Lège-Cap-Ferret</li>
+    <li><img src="img/blason-ares.png" loading="lazy" alt="">Arès</li>
+    <li><img src="img/blason-andernoslesbains.png" loading="lazy" alt="">Andernos-les-Bains</li>
+    <li><img src="img/blason-lanton.png" loading="lazy" alt="">Lanton</li>
+    <li><img src="img/blason-audenge.png" loading="lazy" alt="">Audenge</li>
+    <li><img src="img/blason-biganos.png" loading="lazy" alt="">Biganos</li>
+    <li><img src="img/blason-marcheprime.png" loading="lazy" alt="">Marcheprime</li>
+    <li><img src="img/blason-mios.png" loading="lazy" alt="">Mios</li>
+    <li><img src="img/blason-leteich.png" loading="lazy" alt="">Le Teich</li>
+    <li><img src="img/blason-gujanmestras.png" loading="lazy" alt="">Gujan-Mestras</li>
+    <li><img src="img/blason-latestedebuch.png" loading="lazy" alt="">La Teste-de-Buch</li>
+    <li><img src="img/blason-arcachon.png" loading="lazy" alt="">Arcachon</li>
+  </ul>
+</div></section>
+
+<section class="bande action"><div class="large">
+  <div>
+    <h2>Une application simple, faite pour le Bassin</h2>
+    <dl>
+      <div><dt>Gratuite</dt><dd>Pas d’abonnement, pas d’achat caché, pas de publicité.</dd></div>
+      <div><dt>Sans compte</dt><dd>Vous l’ouvrez, elle marche. Vos favoris restent sur votre téléphone.</dd></div>
+      <div><dt>Discrète</dt><dd>Elle ne demande jamais votre position. Vous choisissez votre commune.</dd></div>
+      <div><dt>Même sans réseau</dt><dd>Les dernières sorties chargées restent consultables.</dd></div>
+    </dl>
+  </div>
+  <div class="tel"><video src="usage.mp4" poster="img/usage.jpg" width="540" height="1170" muted loop playsinline preload="none" aria-label="L’application en action : idées, fiche d’une sortie, plan et favoris"></video></div>
+</div></section>
+
+<section class="bande savoir"><div class="large">
+  <h2>D’où viennent les sorties&nbsp;?</h2>
+  <p>Des agendas des mairies, des offices de tourisme et d’OpenAgenda. Chaque fiche cite sa source.</p>
+  <p>Les horaires et les lieux peuvent changer : vérifiez auprès de l’organisateur avant de partir. La présence des food trucks est indicative.</p>
+</div></section>
+</main>
+
+<footer class="bande"><div class="large">
+  <nav aria-label="Informations">
+    <a href="mailto:veilledirect@icloud.com">Nous écrire</a>
     <a href="confidentialite.html">Politique de confidentialité</a>
-    <a href="mailto:veilledirect@icloud.com">Nous contacter</a>
     <a href="https://veilledirect.github.io/">Veille Direct</a>
   </nav>
-</main>
-<footer>BassinDirect · Application gratuite · Bassin d’Arcachon</footer>
+  <details><summary>Crédits des images</summary>
+    <p>Écrans de l’application, décembre 2026. Photos : office de tourisme, Kevin Biette, Domaine de Certes et Graveyron, Jacques Gillon PNRLG · SIRTAQUI · <a href="https://creativecommons.org/licenses/by-nd/4.0/deed.fr">CC BY-ND 4.0</a>. Plan : © IGN – Plan IGN.</p>
+    <p>Blasons, dessins libres de Wikimedia Commons convertis en images : <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20L%C3%A8ge-Cap-Ferret%20%28Gironde%29.svg">Lège-Cap-Ferret</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20Ar%C3%A8s%20%28Gironde%29.svg">Arès</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20Andernos-les-Bains%20%28Gironde%29.svg">Andernos-les-Bains</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20Lanton%20%28Gironde%29.svg">Lanton</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20Audenge%20%28Gironde%29.svg">Audenge</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20Biganos%20%28Gironde%29.svg">Biganos</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20Marcheprime%20%28Gironde%29.svg">Marcheprime</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:CoA%20fr%20Mios%2033.svg">Mios</a> (Brieg, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20Le%20Teich%20%28Gironde%29.svg">Le Teich</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20Gujan-Mestras%20%28Gironde%29.svg">Gujan-Mestras</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20La%20Teste-de-Buch%20%28Gironde%29.svg">La Teste-de-Buch</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Blason%20ville%20fr%20Arcachon%20%28Gironde%29.svg">Arcachon</a> (Henry Salomé, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.fr">CC BY-SA 3.0</a>).</p>
+  </details>
+</div></footer>
+<script>
+{
+  const calme = matchMedia('(prefers-reduced-motion:reduce)');
+  const videos = [...document.querySelectorAll('video')];
+  // Une vidéo ne tourne que lorsqu'elle est visible, et jamais si les animations sont réduites.
+  const vue = new IntersectionObserver(l => { for (const e of l) { if (e.isIntersecting && !calme.matches) e.target.play().catch(() => { e.target.controls = true; }); else e.target.pause(); } }, { threshold:.2 });
+  for (const v of videos) { if (calme.matches) { v.autoplay = false; v.pause(); v.controls = true; } vue.observe(v); }
+}
+</script>
 </body>
 </html>
